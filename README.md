@@ -368,7 +368,7 @@ MIT © [**sabir7718**](https://github.com/sabir7718)
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sabir7718/GeminiScrapper/main/SYxS7/SYxS7.jpg" width="180" />
+  <img src="https://raw.githubusercontent.com/SABIR7718/GeminiScrapper/refs/heads/master/SYxS7/SYxS7.jpg" width="180" />
   <br /><br />
   <strong>Build with Love — SYxS7</strong>
 </p>
