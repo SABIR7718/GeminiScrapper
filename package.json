@@ -1,0 +1,49 @@
+{
+  "name": "gemini-scrapper",
+  "version": "1.0.0",
+  "description": "Gemini web scraper: chat (with image upload), image creation, and image editing. No official API key.",
+  "main": "index.js",
+  "types": "SY-The-Heart-Of-S7/SABIR7718_IX.d.ts",
+  "files": [
+    "SY-The-Heart-Of-S7/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --max-http-header-size=65536 Test-Here/LoVe-Me-SY.js",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "gemini",
+    "google-gemini",
+    "bard",
+    "scraper",
+    "ai",
+    "image-generation",
+    "image-edit",
+    "unofficial",
+    "chatgpt-alternative"
+  ],
+  "author": "sabir7718",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sabir7718/GeminiScrapper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sabir7718/GeminiScrapper/issues"
+  },
+  "homepage": "https://github.com/sabir7718/GeminiScrapper#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@sabir7718/log": "latest"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.0"
+  }
+}
